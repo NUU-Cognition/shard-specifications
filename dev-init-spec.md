@@ -108,8 +108,7 @@ Subtypes are expressed as tags. Common subtypes:
 
 ## File Structure
 
-- Location: `Mesh/Specs/(Spec) Name/`
-- Archive: `Mesh/Archive/Specs/(Spec) Name/`
+- Location: `Mesh/Specs/(Spec) Name/`. An archived spec stays in this folder with the status `archived`.
 - Dashboard: `(Dashboard) Specs.md`
 
 ## Skills
@@ -118,7 +117,7 @@ Subtypes are expressed as tags. Common subtypes:
 |-------|------|---------|
 | Create Spec | `dev-sk-spec-create.md` | Create a new specification folder and root file |
 | Add Section | `dev-sk-spec-add_section.md` | Add a sub-spec to an existing specification |
-| Archive Spec | `dev-sk-spec-archive.md` | Archive a completed or obsolete specification |
+| Archive Spec | `dev-sk-spec-archive.md` | Set the status `archived` on a completed or obsolete specification; move no file |
 
 ## Workflows
 

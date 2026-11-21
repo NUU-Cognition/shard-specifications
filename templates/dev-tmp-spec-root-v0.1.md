@@ -10,7 +10,7 @@ id: [generate-uuid4]
 tags:
   - "#spec/spec"
   - "#spec/[architecture|protocol|schema|api|process|requirements|convention]"
-status: [draft|approved|implemented]
+status: [draft|approved|implemented|archived]
 increment: [[parent increment hyperlink]]
 tasks:
 depends-on:

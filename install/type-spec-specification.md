@@ -15,7 +15,6 @@ A versioned, normative document that defines how something works or should work.
 |----------|-------|
 | Tag | Subtype-based: `#spec/architecture`, `#spec/protocol`, `#spec/schema`, `#spec/api`, `#spec/process`, `#spec/requirements`, `#spec/convention` |
 | Location | `Mesh/Specs/(Spec) Name/` |
-| Archive | `Mesh/Archive/Specs/(Spec) Name/` |
 | Naming | Root: `(Spec) Name.md` / Sub-specs: `(Spec) Name . Section.md` |
 | Numbering | None (name-based) |
 

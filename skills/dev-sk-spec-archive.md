@@ -4,7 +4,7 @@ This skill belongs to the Specifications shard. Ensure you have [[dev-init-spec]
 
 # Skill: Archive Spec
 
-Archive a completed or obsolete specification by moving its entire folder to the archive.
+Archive a completed or obsolete specification: set its status to `archived`. The spec folder stays where it is.
 
 # Input
 
@@ -14,9 +14,10 @@ Archive a completed or obsolete specification by moving its entire folder to the
 
 1. Read the root spec file to confirm status is `implemented`
    - If not yet implemented, confirm with the user before archiving
-2. Move the entire folder from `Mesh/Specs/(Spec) [Name]/` to `Mesh/Archive/Specs/(Spec) [Name]/`
-3. Update session tracking in the root spec
+2. Set `status: archived` in the frontmatter of the root spec file and of each section file in `Mesh/Specs/(Spec) [Name]/`
+3. Do not move, rename, or delete a file or the folder. An archived spec stays in `Mesh/Specs/(Spec) [Name]/`
+4. Update session tracking in the root spec
 
 # Output
 
-- Spec folder moved to `Mesh/Archive/Specs/`
+- The root spec and each section of the spec have the status `archived`, in their folder

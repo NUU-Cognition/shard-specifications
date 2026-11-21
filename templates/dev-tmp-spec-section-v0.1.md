@@ -9,7 +9,7 @@ id: [generate-uuid4]
 tags:
   - "#spec/spec"
   - "#spec/[architecture|protocol|schema|api|process|requirements|convention]"
-status: [draft|approved|implemented]
+status: [draft|approved|implemented|archived]
 parent: "[[(Spec) Parent Name]]"
 uses-rfc2119: [true|false]
 orb:
