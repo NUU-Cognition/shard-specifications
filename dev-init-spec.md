@@ -109,7 +109,6 @@ Subtypes are expressed as tags. Common subtypes:
 ## File Structure
 
 - Location: `Mesh/Specs/(Spec) Name/`. An archived spec stays in this folder with the status `archived`.
-- Dashboard: `(Dashboard) Specs.md`
 
 ## Skills
 

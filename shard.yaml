@@ -13,9 +13,5 @@ types:
   - name: Specification
     source: type-spec-specification.md
 
-install:
-  - source: (Dashboard) Specs.md
-    dest: Mesh/(Dashboard) Specs.md
-    once: true
 folders:
   - Mesh/Specs/

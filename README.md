@@ -22,7 +22,7 @@ Shards/(Dev) Specifications/
 ├── knowledge/
 │   └── knw-spec-conventions.md    # Writing conventions and RFC 2119
 └── install/
-    └── (Dashboard) Specs.md       # DataviewJS dashboard
+    └── type-spec-specification.md # Type definition
 ```
 
 ## Artifact Location
